@@ -1,16 +1,68 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**udayvankadaru/udayvankadaru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Uday Sai 👋
 
-Here are some ideas to get you started:
+**Computer Science Student · Developer · Technology Enthusiast**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Learn. Build. Innovate.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-udayvankadaru-181717?style=for-the-badge&logo=github)](https://github.com/udayvankadaru)
+![Open to internships](https://img.shields.io/badge/Open%20to-Internships-238636?style=for-the-badge)
+
+</div>
+
+---
+
+## About me
+
+I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Institute of Science & Technology, India.
+
+- Building practical web applications and exploring AI-powered solutions.
+- Learning cloud computing through Google Cloud Skills Boost.
+- Strengthening my programming, problem-solving and software engineering skills.
+- Interested in internships, hackathons and collaborative development.
+
+## Featured projects
+
+| Project | What it's about | Technologies |
+| :--- | :--- | :--- |
+| [AgriScanAI](https://github.com/udayvankadaru/AgriScanAI) | Crop disease detection and smart farm management application | React, TypeScript, Tailwind CSS |
+| [Job Tracker](https://github.com/udayvankadaru/Job-Tracker) | CLI for tracking job applications, deadlines and priorities | Python, SQLite |
+| [Portfolio UV](https://github.com/udayvankadaru/Portfolio-UV) | Responsive developer portfolio | React, TypeScript, Vite |
+| [Hand Gesture VFX](https://github.com/udayvankadaru/hand-gesture-vfx) | Hand gesture and visual effects project | Explore repository |
+
+## Technologies I'm working with
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+## Highlights
+
+- 🏆 Runner-up in my first 24-hour hackathon, working on a quantum risk dashboard with a three-member team.
+- ☁️ Hands-on learning through Google Cloud Skills Boost labs.
+- 🤝 Contributing to web development club learning activities.
+
+## Currently learning
+
+- Data structures and algorithms
+- Full-stack web development
+- Cloud computing and AI integration
+
+---
+
+<div align="center">
+
+**Always learning, one project at a time.**
+
+[Explore my repositories](https://github.com/udayvankadaru?tab=repositories) · [Follow me on GitHub](https://github.com/udayvankadaru)
+
+</div>
