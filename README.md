@@ -33,6 +33,14 @@ I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Ins
 | [Job Tracker](https://github.com/udayvankadaru/Job-Tracker) | CLI application with CRUD operations, SQLite storage, search, filtering, deadline tracking and CSV export | Python, SQLite |
 | [Hand Gesture VFX](https://github.com/udayvankadaru/hand-gesture-vfx) | Webcam-based hand tracking, gesture classification and interactive 3D particle visuals | JavaScript, Three.js, MediaPipe |
 
+### Project demonstrations
+
+- [AgriScanAI — configured Vercel deployment](https://agri-scan-ai-omega.vercel.app)
+- [Job Tracker — application screenshots](https://github.com/udayvankadaru/Job-Tracker#demo)
+- [Hand Gesture VFX — GitHub Pages demo](https://udayvankadaru.github.io/hand-gesture-vfx/VFX.HTML)
+
+Hosted demo availability has not yet been independently confirmed; each repository includes local setup instructions.
+
 ### Additional work
 
 - [Portfolio UV](https://github.com/udayvankadaru/Portfolio-UV) — Responsive developer portfolio with project highlights, credentials and a print-friendly résumé. Static site source is complete; GitHub Pages deployment pending.
