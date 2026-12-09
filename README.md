@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Uday Sai 👋
+# UDAY SAI
 
-**Computer Science Student · Developer · Technology Enthusiast**
+**COMPUTER SCIENCE STUDENT / DEVELOPER / TECH ENTHUSIAST**
 
-*Learn. Build. Innovate.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&height=55&lines=Learn.+Build.+Innovate.;Exploring+AI+and+Cloud+Computing;Building+Practical+Web+Applications" alt="Learn. Build. Innovate. Exploring AI and cloud computing. Building practical web applications." />
 
 [![GitHub](https://img.shields.io/badge/GitHub-udayvankadaru-181717?style=for-the-badge&logo=github)](https://github.com/udayvankadaru)
 ![Open to internships](https://img.shields.io/badge/Open%20to-Internships-238636?style=for-the-badge)
@@ -50,6 +50,21 @@ I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Ins
 - 🏆 Runner-up in my first 24-hour hackathon, working on a quantum risk dashboard with a three-member team.
 - ☁️ Hands-on learning through Google Cloud Skills Boost labs.
 - 🤝 Contributing to web development club learning activities.
+
+## GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/udayvankadaru#year-list">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udayvankadaru&amp;theme=github_dark" alt="GitHub contribution activity over time" />
+</a>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udayvankadaru&amp;theme=github_dark" alt="GitHub contribution statistics" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=udayvankadaru&amp;theme=github_dark" alt="Public repositories by primary programming language" />
+
+[View my GitHub contributions](https://github.com/udayvankadaru)
+
+</div>
 
 ## Currently learning
 
