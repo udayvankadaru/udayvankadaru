@@ -35,7 +35,7 @@ I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Ins
 
 ### Additional work
 
-- [Portfolio UV](https://github.com/udayvankadaru/Portfolio-UV) — React and TypeScript portfolio project; source upload in progress.
+- [Portfolio UV](https://github.com/udayvankadaru/Portfolio-UV) — Responsive developer portfolio with project highlights, credentials and a print-friendly résumé. Static site source is complete; GitHub Pages deployment pending.
 - [Frontend practice projects](https://github.com/udayvankadaru/Uday-Vankadaru) — early HTML, CSS and JavaScript exercises.
 
 
@@ -108,6 +108,6 @@ I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Ins
 
 **Always learning, one project at a time.**
 
-[Explore my repositories](https://github.com/udayvankadaru?tab=repositories) · [Portfolio source](https://github.com/udayvankadaru/Portfolio-UV) · [LinkedIn](https://www.linkedin.com/in/uday-vankadaru-71a1a3175) · [GitHub profile](https://github.com/udayvankadaru)
+[Explore my repositories](https://github.com/udayvankadaru?tab=repositories) · [Portfolio source & résumé](https://github.com/udayvankadaru/Portfolio-UV) · [LinkedIn](https://www.linkedin.com/in/uday-vankadaru-71a1a3175) · [GitHub profile](https://github.com/udayvankadaru)
 
 </div>
