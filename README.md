@@ -7,6 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&height=55&lines=Learn.+Build.+Innovate.;Exploring+AI+and+Cloud+Computing;Building+Practical+Web+Applications" alt="Learn. Build. Innovate. Exploring AI and cloud computing. Building practical web applications." />
 
 [![GitHub](https://img.shields.io/badge/GitHub-udayvankadaru-181717?style=for-the-badge&logo=github)](https://github.com/udayvankadaru)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uday-vankadaru-71a1a3175)
 ![Open to internships](https://img.shields.io/badge/Open%20to-Internships-238636?style=for-the-badge)
 
 </div>
@@ -85,6 +86,6 @@ I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Ins
 
 **Always learning, one project at a time.**
 
-[Explore my repositories](https://github.com/udayvankadaru?tab=repositories) · [Portfolio source](https://github.com/udayvankadaru/Portfolio-UV) · [GitHub profile](https://github.com/udayvankadaru)
+[Explore my repositories](https://github.com/udayvankadaru?tab=repositories) · [Portfolio source](https://github.com/udayvankadaru/Portfolio-UV) · [LinkedIn](https://www.linkedin.com/in/uday-vankadaru-71a1a3175) · [GitHub profile](https://github.com/udayvankadaru)
 
 </div>
