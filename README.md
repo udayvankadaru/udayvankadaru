@@ -104,6 +104,10 @@ Hosted demo availability has not yet been independently confirmed; each reposito
 
 </div>
 
+## Coding & DSA learning lab
+
+[Explore my learning workspace](learning/README.md) — beginner practice tracks for Python, Java and DSA, with a 30-day roadmap and an honest progress log. Starter materials are AI-assisted; individual solutions will be added as I complete and test them.
+
 ## Currently learning
 
 - Data structures and algorithms
