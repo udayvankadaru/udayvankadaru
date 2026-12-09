@@ -2,7 +2,7 @@
 
 # Uday Sai Vankadaru
 
-**COMPUTER SCIENCE STUDENT / DEVELOPER / TECH ENTHUSIAST**
+**B.Tech CSE Student | Software Development | Web Applications & AI**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&height=55&lines=Learn.+Build.+Innovate.;Exploring+AI+and+Cloud+Computing;Building+Practical+Web+Applications" alt="Learn. Build. Innovate. Exploring AI and cloud computing. Building practical web applications." />
 
@@ -15,7 +15,9 @@
 
 ## About me
 
-I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Institute of Science & Technology, India.
+I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Institute of Science & Technology, India. I enjoy building practical software, from database-backed Python tools to interactive web applications.
+
+**Seeking:** Software development, Python and web development internship opportunities.
 
 - Building practical web applications and exploring AI-powered solutions.
 - Learning cloud computing through Google Cloud Skills Boost.
@@ -24,12 +26,17 @@ I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Ins
 
 ## Featured projects
 
-| Project | What it's about | Technologies |
+| Project | What it demonstrates | Technologies |
 | :--- | :--- | :--- |
-| [AgriScanAI](https://github.com/udayvankadaru/AgriScanAI) | Crop disease detection and smart farm management application | React, TypeScript, Tailwind CSS |
-| [Job Tracker](https://github.com/udayvankadaru/Job-Tracker) | CLI for tracking job applications, deadlines and priorities | Python, SQLite |
-| [Portfolio UV](https://github.com/udayvankadaru/Portfolio-UV) | Responsive developer portfolio | React, TypeScript, Vite |
-| [Hand Gesture VFX](https://github.com/udayvankadaru/hand-gesture-vfx) | Hand gesture and visual effects project | Explore repository |
+| [AgriScanAI](https://github.com/udayvankadaru/AgriScanAI) | AI-assisted crop analysis prototype, farm management UI and backend API integration | React, TypeScript, Tailwind CSS, Python, FastAPI |
+| [Job Tracker](https://github.com/udayvankadaru/Job-Tracker) | CLI application with CRUD operations, SQLite storage, search, filtering, deadline tracking and CSV export | Python, SQLite |
+| [Hand Gesture VFX](https://github.com/udayvankadaru/hand-gesture-vfx) | Webcam-based hand tracking, gesture classification and interactive 3D particle visuals | JavaScript, Three.js, MediaPipe |
+
+### Additional work
+
+- [Portfolio UV](https://github.com/udayvankadaru/Portfolio-UV) — React and TypeScript portfolio project; source upload in progress.
+- [Frontend practice projects](https://github.com/udayvankadaru/Uday-Vankadaru) — early HTML, CSS and JavaScript exercises.
+
 
 ## Technologies I'm working with
 
@@ -78,6 +85,6 @@ I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Ins
 
 **Always learning, one project at a time.**
 
-[Explore my repositories](https://github.com/udayvankadaru?tab=repositories) · [Follow me on GitHub](https://github.com/udayvankadaru)
+[Explore my repositories](https://github.com/udayvankadaru?tab=repositories) · [Portfolio source](https://github.com/udayvankadaru/Portfolio-UV) · [GitHub profile](https://github.com/udayvankadaru)
 
 </div>
