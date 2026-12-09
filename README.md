@@ -1,6 +1,6 @@
 <div align="center">
 
-# UDAY SAI
+# Uday Sai Vankadaru
 
 **COMPUTER SCIENCE STUDENT / DEVELOPER / TECH ENTHUSIAST**
 
