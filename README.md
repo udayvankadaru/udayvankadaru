@@ -59,6 +59,28 @@ I'm a third-year B.Tech Computer Science & Engineering student at Amrita Sai Ins
 - ☁️ Hands-on learning through Google Cloud Skills Boost labs.
 - 🤝 Contributing to web development club learning activities.
 
+## Certifications & professional learning
+
+| Course / program | Issuer | Completed |
+| :--- | :--- | :--- |
+| [Java Programming](https://coursera.org/verify/H4Y41D802861) | Amrita Sai Institute of Science and Technology / Coursera | Dec 2025 |
+| [Data Mining](https://coursera.org/verify/4C2G9JQJJER7) | Amrita Sai Institute of Science and Technology / Coursera | Dec 2025 |
+| Claude Code 101 | Anthropic | May 2026 |
+| Claude 101 | Anthropic | — |
+| UX Design Introduction Job Simulation | Lloyds Banking Group / Forage | Oct 2025 |
+| Excel: From Beginner to Expert | Analytics Vidhya | May 2026 |
+
+**Google Cloud learning:** Analyze Speech & Language with Google APIs — introductory Machine Learning & AI skill badge (public credential link pending).
+
+## Hackathons & technical events
+
+| Event | Organizer | Recognition |
+| :--- | :--- | :--- |
+| KRIYOVA 2026 — 24-Hour Hackathon | Project-Q / PSCMR College of Engineering and Technology | Participation |
+| ElevateX — 12-Hour Hackathon | Codegnan Community Hub | Participation, Jan 2026 |
+| International Level Bootcamp on DSA for DeepTech | Brainovision Solutions India Pvt. Ltd. | Participation, May 2026 |
+| AI QuizOff 2026 | Devengers | Participation |
+
 ## GitHub activity
 
 <div align="center">
